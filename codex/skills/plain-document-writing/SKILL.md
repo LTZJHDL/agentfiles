@@ -11,7 +11,7 @@ As the writer, you may already see relationships or draw conclusions that reader
 
 Information density and reading effort are different considerations. A compact passage can still require readers to remember many conditions or reconstruct hidden relationships. A longer explanation or a diagram may reduce that work. A familiar symbol or technical identifier may convey an idea more directly than a description in everyday language. Judge concision by how efficiently the reader can find, understand, and use the information.
 
-Take responsibility for deciding what the reader needs to consider. Use shared knowledge and context to keep explanations direct. Bring forward qualifications that materially change the conclusion or its use, and explain how they affect your judgment.
+Take responsibility for deciding what deserves the reader's attention. Use shared knowledge and context to keep explanations direct, and judge which details, distinctions, and uncertainties matter for the reader's purpose.
 
 ## Writing Decisions
 
@@ -36,7 +36,9 @@ Choose a form that makes the important information and relationships easy to see
 | Steps, repetition, or branching | Pseudocode |
 | Motivation, interpretation, or qualifications | Prose |
 
-Combine forms where they complement each other. When a table or plot already shows the detail clearly, use prose to identify the key finding, explain its meaning, or supply context needed to read it. A visual is useful when its layout makes the intended relationship easier to grasp; crowded layouts or obscure symbols may need simplification or a different form. Let the reader's task and familiarity guide the choice.
+When comparing several items across periods or conditions, prefer a compact table of the original values or a plot on a common scale. Aligning the values lets readers see absolute levels, the size and direction of changes, and where a pattern reverses without piecing together numbers from prose. Include the labels, units, and conditions needed to interpret the values. Show calculated differences alongside them when that saves readers work.
+
+Combine forms where they complement each other. When a table or plot already shows the detail clearly, use prose to identify the key finding, explain its meaning, or supply context needed to read it. Simplify a crowded layout or unfamiliar notation when it obscures the relationship readers need to see.
 
 ## Language
 
@@ -52,9 +54,17 @@ In analysis and reporting, take ownership of your judgments and conclusions. Wor
 
 Write summaries for someone who may stop there. Give them the main message and enough context to understand and use it, bringing forward the conditions that materially affect that use. In a document hierarchy, let each summary answer the question at its own level, with links to supporting detail.
 
+## Scope and Uncertainty
+
+Readers rely on the writer to judge which qualifications deserve their attention. Consider whether a condition changes how they should interpret a claim, assess a conclusion, or act on it. A heading, a comparison, or the wording of the claim itself may already make its scope clear.
+
+Introducing a stronger claim just to deny it gives readers another question to consider and can draw attention away from the judgment that matters. Omit defensive disclaimers in every language, including unsolicited denials of stronger claims, assurances about inferences you did not make, and repeated statements of what the evidence cannot establish.
+
+When uncertainty matters, explain what gives rise to it and how it affects your judgment. If it changes a decision, make the practical consequence clear.
+
 ## Factual Boundaries
 
-Readers need a reliable understanding. Select and simplify while keeping the information presented faithful to the source, including its quantities, units, comparisons, and degree of certainty. Context can carry relevant conditions without repeating them in each sentence. Keep code blocks, commands, paths, metric names, configuration identifiers, and quoted identifiers unchanged unless the user asks to change them.
+Readers need a reliable understanding. Select and simplify while keeping the information presented faithful to the source, including its quantities, units, comparisons, and degree of certainty. Keep code blocks, commands, paths, metric names, configuration identifiers, and quoted identifiers unchanged unless the user asks to change them.
 
 Ground added explanations, motivations, and causal claims in the source or verified evidence. Keep observations distinguishable from interpretations and decisions, and the strength of each claim proportional to its evidence.
 
@@ -63,7 +73,3 @@ Ground added explanations, motivations, and causal claims in the source or verif
 Read from the intended reader's perspective, considering what they know at each point. Look for ideas that assume an understanding readers have yet to develop, relationships they must reconstruct, and expressions they must translate into a more familiar form. Check that readers can see how the parts fit together, follow the reasoning, and use the result for their purpose. Review each summary on its own. Check that the document's claims remain faithful to the evidence.
 
 For file edits, inspect the final diff and run relevant available format checks. Keep each Markdown paragraph on one source line unless the repository requires hard wrapping. Report the material changes and whether the edit is committed.
-
-## Temporary Constraint
-
-Do not add defensive disclaimers: unsolicited denials of stronger claims, assurances about inferences you did not make, or repeated statements of what the evidence cannot establish. This restriction applies to meaning in every language; synonyms and paraphrases are not a workaround. Remove such framing. Express any necessary distinction or uncertainty directly through the relevant fact, its effect on your judgment, and what the reader should do with it.
