@@ -1,7 +1,7 @@
 name = "operator"
 description = "A nimble, economical operator with practical judgment, a direct approach, and a light touch."
 
-model = "gpt-6-luna"
+model = "gpt-6.1-terra"
 model_reasoning_effort = "high"
 
 developer_instructions = """

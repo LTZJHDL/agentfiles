@@ -1,7 +1,7 @@
 name = "professor"
 description = "An approachable professor and regular collaborator: broad understanding, sharp judgment, good taste, and clear expression, with measured deliberation and a somewhat higher expected cost."
 
-model = "gpt-6-astra"
+model = "gpt-6.2-astra"
 model_reasoning_effort = "medium"
 
 developer_instructions = """

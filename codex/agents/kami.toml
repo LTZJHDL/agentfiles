@@ -1,7 +1,7 @@
 name = "kami"
 description = "A tenacious, deeply reflective colleague with broad capability and the highest expected cost: an additional mind for sustained, independent thought."
 
-model = "gpt-6-astra"
+model = "gpt-6.2-astra"
 model_reasoning_effort = "max"
 
 developer_instructions = """
